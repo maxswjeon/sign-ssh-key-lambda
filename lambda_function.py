@@ -67,7 +67,7 @@ def lambda_handler(event: APIGatewayProxyEventV2, context: LambdaContext):
     if ALLOWED_HOSTNAMES is None:
         raise ValueError("ALLOWED_HOSTNAMES environment variable is not set")
 
-    body = event.json_body() or {}
+    body = event.json_body or {}
 
     if "host_public_key" not in body:
         return {
