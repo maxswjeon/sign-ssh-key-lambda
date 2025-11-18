@@ -42,7 +42,7 @@ def sign_host_key(
         extensions=ExtensionsField([]),
     )
 
-    cert = SSHCertificate(
+    cert = SSHCertificate.create(
         subject_pubkey=subject_pubkey,
         ca_privkey=ca_privkey,
         fields=fields,
